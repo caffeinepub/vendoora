@@ -1,0 +1,40 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-10T09:52:10.977Z",
+  "summary": "Diff implements the Pinterest mesh + chrome-glass landing identity updates (gradient text wordmark, taller glass header, mesh background, accent palette, hero copy/typography, upgraded 4x3 category grid with holographic borders + hover animations, updated stacked FAB styling) and adds a new dark-mode Vendor Command Center dashboard with required sections (analytics row w/ graph + pulsing badge + conditional Top Rated, inventory feed w/ sliders, Vibe Reels tray/manager, seller suite w/ deterministic “AI-suggested price”, and order/logistics timeline + countdown + OTP flow).",
+  "missing_requirements": [],
+  "hallucinated_features": [
+    {
+      "description": "Added a “Built with … using caffeine.ai” attribution and outbound link in the landing page footer, which was not requested in the BuildRequest.",
+      "reason": "BuildRequest does not mention adding any new footer attribution, third-party promotional links, or branding to caffeine.ai.",
+      "evidence": [
+        "frontend/src/pages/VendooraLandingPage.tsx"
+      ]
+    }
+  ],
+  "confidence": 0.72,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/vendoora/CategoryGrid.tsx",
+    "frontend/src/components/vendoora/HeaderBar.tsx",
+    "frontend/src/components/vendoora/HeroSection.tsx",
+    "frontend/src/components/vendoora/ProductCard.tsx",
+    "frontend/src/components/vendoora/VendorCard.tsx",
+    "frontend/src/components/vendoora/VibeReelsTray.tsx",
+    "frontend/src/components/vendoora/WhatsAppChatFab.tsx",
+    "frontend/src/components/vendoora/vendor/InventoryFeed.tsx",
+    "frontend/src/components/vendoora/vendor/OrderLogisticsTracking.tsx",
+    "frontend/src/components/vendoora/vendor/SecondaryMarketSellerSuite.tsx",
+    "frontend/src/components/vendoora/vendor/VendorAnalyticsRow.tsx",
+    "frontend/src/components/vendoora/vendor/VibeReelsManager.tsx",
+    "frontend/src/components/vendoora/vendor/aiPricing.ts",
+    "frontend/src/index.css",
+    "frontend/src/pages/VendooraLandingPage.tsx",
+    "frontend/src/pages/VendorCommandCenterPage.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

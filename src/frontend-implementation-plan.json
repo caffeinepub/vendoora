@@ -1,0 +1,394 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Vendoora Gen‑Z chrome-glass landing refresh + Vendor Command Center dashboard",
+  "requirements": [
+    {
+      "id": "REQ-25",
+      "summary": "Replace header left cluster logo-mark with gradient text-only VENDOORA wordmark while keeping the adjacent account icon.",
+      "acceptanceCriteria": [
+        "The header no longer renders the logo-mark image (e.g., no <img> logo in the left cluster).",
+        "The word “VENDOORA” is displayed as gradient text (not a solid color) transitioning from Deep Royal Blue to Electric Purple.",
+        "The Account/Login icon button remains visible and is positioned immediately next to the wordmark on the left side of the header."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/vendoora/HeaderBar.tsx",
+          "operation": "modify",
+          "description": "Remove the logo-mark image from the left cluster and render only the “VENDOORA” wordmark using the existing heading font in an ultra-bold weight with a left-to-right gradient; keep the circular Account button immediately adjacent. Use existing shadcn-ui Button for the account icon; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add/adjust a reusable gradient-text utility suitable for the header wordmark (Deep Royal Blue → Electric Purple) while preserving the existing Clash Display heading font utility."
+        }
+      ]
+    },
+    {
+      "id": "REQ-26",
+      "summary": "Increase header height and apply premium chrome-tinted frosted-glass styling without breaking existing controls across breakpoints.",
+      "acceptanceCriteria": [
+        "Header height/vertical padding is visibly increased compared to the current implementation while remaining sticky/fixed.",
+        "Header background uses a frosted glass effect with a silver/chrome-tinted blur (glassmorphism) and does not reduce readability of controls.",
+        "Location picker, search input (placeholder remains “Find Services or Products”), Account icon, and Vendor toggle remain functional and responsive at mobile breakpoints."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/vendoora/HeaderBar.tsx",
+          "operation": "modify",
+          "description": "Adjust header container padding/height and update header wrapper classes to use an enhanced glassmorphic/chrome treatment while keeping the center LocationPicker + search pill and right Vendor toggle layout responsive. Continue using existing shadcn-ui Input/Switch/Label/Button; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Refine the existing .glass-morphic utility (or add a chrome-variant utility) to include a subtle silver/chrome-tinted blur and border treatment that maintains readability."
+        }
+      ]
+    },
+    {
+      "id": "REQ-27",
+      "summary": "Add an active-state neon glow style to the Vendor Mode toggle while keeping accessibility and keyboard operability.",
+      "acceptanceCriteria": [
+        "When Vendor Mode is enabled, the toggle control has a distinct neon glow effect that is not present when disabled.",
+        "The toggle remains keyboard operable and its state remains clearly indicated."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/vendoora/HeaderBar.tsx",
+          "operation": "modify",
+          "description": "Apply an active-state class/attribute-driven styling hook to the Vendor Mode toggle wrapper so the UI can visually glow when enabled, without changing the underlying shadcn-ui Switch behavior. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add a neon-glow utility (and any needed data-state selectors) that can be applied when the Vendor Mode toggle is checked, ensuring accessible contrast and clear on/off differentiation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-28",
+      "summary": "Set a Soft Cream (or light lavender-grey) base background and add subtle mesh-gradient corner blobs on the landing page.",
+      "acceptanceCriteria": [
+        "Primary page background renders as Soft Cream (#FCFBF7) or a close light lavender-grey and is consistent across the landing page.",
+        "At least 2–4 subtle, blurred mesh-gradient elements are visible in page corners/edges without interfering with text legibility.",
+        "Mesh gradients are decorative only and do not break scrolling performance on typical mobile devices."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/VendooraLandingPage.tsx",
+          "operation": "modify",
+          "description": "Update the landing page root wrapper to use a Soft Cream base and include decorative mesh-blob background elements (2–4) positioned in corners/edges, ensuring they don’t interfere with content and remain performant."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update global background token(s) to Soft Cream (#FCFBF7) (or a close light lavender-grey) and add reusable mesh-blob utilities (blurred gradients in soft pink/peach/teal) for decorative background layering."
+        }
+      ]
+    },
+    {
+      "id": "REQ-29",
+      "summary": "Apply the accent palette across UI: Electric Cobalt actions, Sunset Orange condition badges, Soft Mint verified indicators, and holographic silver hover highlights; keep all user text in English.",
+      "acceptanceCriteria": [
+        "Primary action buttons visually use an Electric Cobalt accent (or equivalent token) rather than the existing primary color styling.",
+        "Product condition badges visually use Sunset Orange for emphasis (while still indicating New vs Used in text).",
+        "Verified indicators (badges/labels) visually use Soft Mint styling.",
+        "Hover/focus states on interactive cards/tiles include a holographic-silver style highlight/border effect."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Introduce/adjust CSS variables and utilities for: Electric Cobalt (primary actions), Sunset Orange (condition badges), Soft Mint (verified), and holographic silver hover/focus borders/highlights; ensure defaults still render English UI text unchanged."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme to expose the new accent tokens/utilities (e.g., additional named colors/animations for holographic hover) for consistent usage across components."
+        },
+        {
+          "path": "frontend/src/components/vendoora/ProductCard.tsx",
+          "operation": "modify",
+          "description": "Update product condition badge styling to use Sunset Orange emphasis for New/Used while keeping condition text visible and readable. Continue using shadcn-ui Badge/Button/Card; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/vendoora/VendorCard.tsx",
+          "operation": "modify",
+          "description": "Update Verified indicator styling to Soft Mint (badge/background/foreground) and ensure interactive hover states get a holographic-silver highlight. Continue using shadcn-ui Badge/Card/Button; verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-30",
+      "summary": "Update Hero headline copy and typography with a split treatment and correct supporting sub-text punctuation.",
+      "acceptanceCriteria": [
+        "Hero headline text matches exactly: “Plan Your Events, Pocket-Friendly Prices.”",
+        "The headline is visually split into two styles: the first phrase bold (sans/heading) and the second phrase uses an italic serif style.",
+        "Hero supporting sub-text matches exactly and ends with a period: “Find trusted vendors and quality products for your perfect event.”"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/vendoora/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Render the headline as two styled spans: “Plan Your Events” in bold heading style and “Pocket-Friendly Prices” in a contrasting italic serif style, with exact punctuation; update supporting sub-text to match exactly and end with a period."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add a utility class for the italic serif headline fragment (using a suitable serif stack + italic) to create the requested contrast alongside the existing heading font."
+        }
+      ]
+    },
+    {
+      "id": "REQ-31",
+      "summary": "Refactor service category bento grid into a symmetrical 4x3 layout with 32px radius, holographic gradient borders, and pill glass buttons.",
+      "acceptanceCriteria": [
+        "On desktop widths, the service grid renders as 4 columns by 3 rows (12 tiles total).",
+        "Each tile has a holographic/iridescent-looking gradient border and a 32px corner radius.",
+        "Each tile contains a small pill-shaped glassmorphic action button (e.g., “Explore”) that remains consistent across all 12 tiles."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/vendoora/CategoryGrid.tsx",
+          "operation": "modify",
+          "description": "Update the grid to a clean, symmetrical 4x3 desktop layout (12 tiles) and apply 32px radius tiles with a subtle holographic/iridescent gradient border; ensure each tile contains a tiny pill-shaped glassmorphic button (keep using shadcn-ui Button). Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add reusable holographic/iridescent gradient border utilities (e.g., via background-clip or layered borders) plus glassmorphic pill button styling helpers matching the new bento grid."
+        }
+      ]
+    },
+    {
+      "id": "REQ-32",
+      "summary": "Add subtle hover micro-interactions for category icons to feel like 3D animated glass icons using existing icon assets.",
+      "acceptanceCriteria": [
+        "Hovering a service tile causes its icon to animate subtly (e.g., translate/rotate/scale) and return to rest when not hovered.",
+        "No new categories are added and the existing 12 category icon assets remain the source imagery.",
+        "Animations do not block clicks/taps and do not cause layout shift."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/vendoora/CategoryGrid.tsx",
+          "operation": "modify",
+          "description": "Add client-side hover animations to the existing category icon <img> elements (tilt/float/scale) using transform-only transitions so there is no layout shift and clicks/taps remain functional."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add animation utilities (transform/perspective/will-change) for the 3D glass icon hover micro-interactions and ensure they’re performance-friendly on mobile."
+        }
+      ]
+    },
+    {
+      "id": "REQ-33",
+      "summary": "Restyle the stacked bottom-right FABs: neon-green WhatsApp with pulsing halo and distinct smaller holographic-silver Budget Calculator button.",
+      "acceptanceCriteria": [
+        "The bottom WhatsApp FAB appears neon-green and has a visible pulsing shadow/halo animation.",
+        "The top calculator FAB uses a holographic-silver visual treatment and remains smaller than the WhatsApp FAB.",
+        "The two FABs remain stacked bottom-right, and the calculator FAB still opens the existing budget calculator modal."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/vendoora/WhatsAppChatFab.tsx",
+          "operation": "modify",
+          "description": "Update WhatsApp button styling to neon-green with a pulsing halo animation, and restyle the smaller calculator FAB above it with a holographic-silver treatment; preserve stacking and ensure calculator still triggers the existing modal. Continue using shadcn-ui Button/Tooltip; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Add Tailwind keyframes/animations for the WhatsApp pulsing halo and (if needed) a subtle holographic shimmer for the calculator FAB."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add/adjust utility classes for neon-green pulsing shadows and holographic-silver styling (borders/highlights) used by the stacked FABs."
+        }
+      ]
+    },
+    {
+      "id": "REQ-34",
+      "summary": "Create a new dark-mode Vendor Command Center dashboard UI and switch Vendor Mode to open it instead of onboarding.",
+      "acceptanceCriteria": [
+        "Switching to Vendor Mode routes/views to a new dashboard page/view (not the current multi-step onboarding form).",
+        "Vendor dashboard renders in dark-mode with Deep Charcoal base, Neon Purple accent highlights, and visible glassmorphism on key cards.",
+        "Dashboard uses Clash Display (or the existing heading font) for section headers and a monospace style for numeric KPIs."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/VendorCommandCenterPage.tsx",
+          "operation": "create",
+          "description": "Create the Vendor Mode “Command Center” dashboard view styled in dark mode with Deep Charcoal base, Neon Purple accents, chrome/silver borders, heavy glassmorphism, Clash Display headers, and monospace numerals for KPIs."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Update Vendor Mode rendering so switching to vendor mode shows the new VendorCommandCenterPage instead of VendorOnboardingPage, while keeping the existing dark-mode class toggle behavior."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add dashboard-specific utilities/tokens for Deep Charcoal base, neon purple accents, chrome/silver borders, and a consistent monospace numerals style for metrics."
+        }
+      ]
+    },
+    {
+      "id": "REQ-35",
+      "summary": "Add Vendor Command Center top controls: Back to User Mode button (glass + glow) and Accepting Bookings toggle with Neon Mint glow when active.",
+      "acceptanceCriteria": [
+        "Vendor dashboard shows a top-left back arrow control labeled “Back to User Mode” that returns to the user landing page.",
+        "Vendor dashboard shows a top-right toggle labeled “Accepting Bookings”.",
+        "When “Accepting Bookings” is enabled, the toggle has a visible Neon Mint glow; when disabled, the glow is not shown."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/VendorCommandCenterPage.tsx",
+          "operation": "modify",
+          "description": "Implement a top navigation row with: (1) a glassmorphic back arrow button labeled “Back to User Mode” calling the provided callback, and (2) an “Accepting Bookings” toggle on the right that glows Neon Mint when active. Use shadcn-ui Button/Switch/Label; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add utilities for the back button glass/glow treatment and Neon Mint active glow styling for the live status toggle."
+        }
+      ]
+    },
+    {
+      "id": "REQ-36",
+      "summary": "Add a bento-style analytics top row with Monthly Earnings (line graph), Active Inquiries (pulsing badge), and Rating (stars + Top Rated badge when > 4.5).",
+      "acceptanceCriteria": [
+        "Vendor dashboard renders three distinct analytics cards in a bento row layout on typical desktop widths and stacks appropriately on mobile.",
+        "The “Monthly Earnings” card contains a visible line graph element (mock visualization is acceptable).",
+        "The “Active Inquiries” card displays a numeric count and a pulsing badge indicator.",
+        "The rating card shows a star rating and conditionally shows “Top Rated” when rating > 4.5."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/vendoora/vendor/VendorAnalyticsRow.tsx",
+          "operation": "create",
+          "description": "Create a bento-style analytics row component containing three glassmorphic cards: Monthly Earnings (include a simple holographic SVG line graph), Active Inquiries (count + pulsing badge), and Rating (reuse existing StarRating + conditional “Top Rated” badge when > 4.5). Use shadcn-ui primitives where appropriate; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/VendorCommandCenterPage.tsx",
+          "operation": "modify",
+          "description": "Render the new VendorAnalyticsRow at the top of the Vendor Command Center layout and ensure it stacks properly on mobile."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add styles/utilities for holographic line graph appearance, pulsing notification badges, and chrome/glass KPI card treatments."
+        }
+      ]
+    },
+    {
+      "id": "REQ-37",
+      "summary": "Add an Inventory Feed section with high-fidelity inventory cards and a UI-only rate control slider updating instantly via local state.",
+      "acceptanceCriteria": [
+        "Inventory section renders a list/grid of inventory item cards with item name and units.",
+        "A slider control exists to adjust a displayed rate value for hourly/daily pricing and updates immediately on interaction.",
+        "No backend calls are required; behavior can be driven by local state/mock data."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/vendoora/vendor/InventoryFeed.tsx",
+          "operation": "create",
+          "description": "Create an Inventory Feed section with mock inventory cards (e.g., “Premium White Sofas — 50 units”) and a local-state slider that updates displayed Hourly/Daily rate values in real time. Use shadcn-ui Input/Card/Button where helpful; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/VendorCommandCenterPage.tsx",
+          "operation": "modify",
+          "description": "Add the InventoryFeed section to the Vendor Command Center below the analytics row in a bento-like layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-38",
+      "summary": "Add Vibe Reels UI: story-tray section on user landing and a Vibe Reels Manager in Vendor Command Center (UI-only placeholders).",
+      "acceptanceCriteria": [
+        "User landing page includes a Vibe Reels section styled like a story tray (horizontal feed of vertical tiles).",
+        "Vendor dashboard includes a Vibe Reels Manager section showing a grid/tray of reel items plus an “Add/Upload” UI affordance.",
+        "All reels are mock/placeholder content; no backend or external video services are required."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/vendoora/VibeReelsTray.tsx",
+          "operation": "create",
+          "description": "Create a user-side Vibe Reels section that visually resembles an Instagram Story tray: horizontal feed of vertical 15-second reel tiles with placeholder thumbnails (UI-only)."
+        },
+        {
+          "path": "frontend/src/pages/VendooraLandingPage.tsx",
+          "operation": "modify",
+          "description": "Wire the VibeReelsTray into the landing page (user side) as a new section while maintaining existing layout/scroll behavior."
+        },
+        {
+          "path": "frontend/src/components/vendoora/vendor/VibeReelsManager.tsx",
+          "operation": "create",
+          "description": "Create a Vendor Command Center Vibe Reels Manager section that shows a tray/grid of mock reel items plus an “Add/Upload” UI affordance (UI-only; no real upload/storage). Use shadcn-ui Button/Dialog/Input as appropriate; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/VendorCommandCenterPage.tsx",
+          "operation": "modify",
+          "description": "Wire the VibeReelsManager section into the Vendor Command Center layout."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add shared styling utilities for vertical reel tiles (glass + chrome borders, hover highlights) to support both the user tray and vendor manager."
+        }
+      ]
+    },
+    {
+      "id": "REQ-39",
+      "summary": "Add Secondary Market Seller Suite listing portal with condition grading dropdown and deterministic AI-suggested price heuristic (no external AI).",
+      "acceptanceCriteria": [
+        "Vendor dashboard includes a seller listing UI with fields sufficient to represent a used gear listing (name, condition, price at minimum).",
+        "Condition dropdown shows exactly: Mint, Excellent, Good, Fair.",
+        "An “AI-suggested price” value is displayed and updates based on entered age/condition using a local heuristic; no network calls to AI services occur."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/vendoora/vendor/aiPricing.ts",
+          "operation": "create",
+          "description": "Add a deterministic local heuristic helper that computes an “AI-suggested price” from item age and condition (no network calls, no external AI/LLM integrations)."
+        },
+        {
+          "path": "frontend/src/components/vendoora/vendor/SecondaryMarketSellerSuite.tsx",
+          "operation": "create",
+          "description": "Create the Secondary Market Seller Suite listing portal UI for used event gear, including fields (at minimum: name, condition, price, age) and a live “AI-suggested price” display powered by the local heuristic; condition dropdown options must be exactly: Mint, Excellent, Good, Fair. Use shadcn-ui Input/Select/Button/Card; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/VendorCommandCenterPage.tsx",
+          "operation": "modify",
+          "description": "Wire the SecondaryMarketSellerSuite section into the Vendor Command Center layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-40",
+      "summary": "Add Order & Logistics Tracking section with vertical timeline, 2-hour countdown (turns red within 2 hours), and OTP verification UI for Service Completion (UI-only).",
+      "acceptanceCriteria": [
+        "Vendor dashboard renders a vertical timeline list of upcoming events (mock data acceptable).",
+        "A countdown component is displayed for the next event and changes to a red/emphasis style when within 2 hours of the event start time.",
+        "An OTP input UI is present with a clear label indicating it confirms “Service Completion”; submission can be UI-only (e.g., shows a success state locally)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/vendoora/vendor/OrderLogisticsTracking.tsx",
+          "operation": "create",
+          "description": "Create an Order & Logistics Tracking section with a vertical timeline (mock events), a countdown timer for the next event that visually turns red/emphasis within 2 hours of start, and an OTP verification input to confirm “Service Completion” (UI-only local success state). Use shadcn-ui Input/Button where appropriate; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/VendorCommandCenterPage.tsx",
+          "operation": "modify",
+          "description": "Wire the OrderLogisticsTracking section into the Vendor Command Center layout."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add utilities for the vertical timeline styling, countdown emphasis (red state), and OTP input/glass card styling consistent with the Command Center theme."
+        }
+      ]
+    }
+  ]
+}

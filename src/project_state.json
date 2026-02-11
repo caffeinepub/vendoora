@@ -1,0 +1,481 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 11,
+  "summary": "Shift VENDOORA’s UI brief toward a high-fidelity Gen‑Z “Pinterest mesh + chrome glass” aesthetic: tall glassmorphic silver-blur header with gradient VENDOORA wordmark (no logo icon) and neon-glow Vendor toggle; soft-cream/lavender base with corner mesh gradients and new accent palette; holographic/iridescent bordered 4x3 service bento grid with 3D animated glass icons; hero typography split (bold + italic serif contrast); and expand Vendor Mode into a dark charcoal neon-purple “Command Center” dashboard with analytics, inventory, seller suite, and logistics/verification flows.",
+  "architectural_notes": [
+    "Core navigation hierarchy: Location first, then Search, then Categories; include dual-mode navigation via Vendor Mode toggle.",
+    "Design should be mobile-responsive; use auto-layout principles for responsive behavior.",
+    "Typography update: Clash Display for headings and Poppins for body; optional script accent for a highlighted promise phrase.",
+    "Budget Calculator UX update: launched from small floating icon above WhatsApp; opens as a modal overlay (not inline section) with multi-step/progress indicator and results visualization (donut chart).",
+    "Content IA update: add 'About Us/Story' trust section; footer includes minimalist links for Vendor Terms & Conditions and Legal.",
+    "Header branding: use VENDOORA wordmark only (no logo icon) with deep-royal-blue→electric-purple text gradient; tall glassmorphic header with subtle chrome/silver blur.",
+    "Background system: replace plain white with soft cream (#FCFBF7) or light lavender-grey base plus subtle corner mesh gradients (soft pink/peach/teal) for depth.",
+    "Accent palette roles: Electric Cobalt for primary actions, Sunset Orange for New/Used badges, Soft Mint for Verified status, Holographic Silver for hover/iridescent effects.",
+    "Service grid styling: holographic/iridescent gradient borders + 3D animated glass icons with gentle hover motion; tiny glass pill buttons inside tiles.",
+    "Vendor dashboard style: deep charcoal base with neon purple accents; use monospace numerals for fintech-like metrics and heavy frosting/glass cards over mesh background."
+  ],
+  "known_issues": [
+    "Location picker request mentions GPS, but existing constraint states no GPS/geolocation integration; requires reconciliation (manual selector vs GPS)."
+  ],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-mobile-first-responsive-landing-page-ui-for-the-event-vendor-marketplace-named-vendoora-combining-a-urban-company-style-service-booking-discovery-and-b-olx-style-product-listing-presentation",
+      "title": "Create a mobile-first, responsive landing page UI for the event vendor marketplace named “VENDOORA”, combining (a) Urban Company-style service booking discovery and (b) OLX-style product listing presentation.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-header-layout-with-1-a-location-picker-ui-2-a-search-bar-with-placeholder-text-services-or-products-and-3-a-switch-to-vendor-mode-toggle-button",
+      "title": "Implement the header layout with (1) a location picker UI, (2) a search bar with placeholder text “Services or Products”, and (3) a “Switch to Vendor Mode” toggle button.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-due-to-platform-constraints-no-gps-geolocation-integration-implement-the-location-picker-as-a-manual-selector-city-locality-input-and-or-dropdown-and-optionally-include-a-disabled-or-non-functional-use-current-location-affordance-with-clear-ui-text-indicating-it-is-not-available",
+      "title": "Due to platform constraints (no GPS/geolocation integration), implement the location picker as a manual selector (city/locality input and/or dropdown) and optionally include a disabled or non-functional “Use current location” affordance with clear UI text indicating it is not available.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-hero-section-with-a-clean-search-interface-headline-text-plan-your-event-and-a-grid-of-exactly-12-category-icons-with-labels-including-at-least-catering-tent-house-venues",
+      "title": "Build the Hero section with a clean search interface, headline text “Plan your Event”, and a grid of exactly 12 category icons with labels (including at least: Catering, Tent House, Venues).",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-marketplace-section-in-an-olx-style-presentation-a-horizontally-scrollable-row-titled-buy-sell-event-gear-containing-product-cards-that-show-price-condition-new-used-and-location",
+      "title": "Add a “Marketplace” section in an OLX-style presentation: a horizontally scrollable row titled “Buy/Sell Event Gear” containing product cards that show price, condition (New/Used), and location.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-and-render-vendor-cards-that-include-a-visible-verified-badge-star-rating-starting-price-and-distance-in-km",
+      "title": "Design and render Vendor cards that include: a visible “Verified” badge, star rating, “Starting Price”, and “Distance in KM”.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-feature-highlight-elements-1-a-budget-calculator-widget-in-page-and-2-a-whatsapp-chat-quick-action-button",
+      "title": "Add feature highlight elements: (1) a Budget Calculator widget in-page and (2) a WhatsApp Chat quick-action button.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-the-specified-visual-style-consistently-across-the-ui-primary-color-is-royal-blue-or-deep-purple-with-ample-white-space-and-a-minimalist-indian-tech-aesthetic-typography-uses-a-clean-sans-serif-inter-or-poppins-like",
+      "title": "Apply the specified visual style consistently across the UI: primary color is Royal Blue or Deep Purple, with ample white space and a minimalist Indian tech aesthetic; typography uses a clean sans-serif (Inter- or Poppins-like).",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-use-realistic-seeded-mock-data-categories-vendors-products-to-demonstrate-all-sections-and-states-including-verified-vs-non-verified-vendors-and-new-vs-used-products-without-requiring-backend-integration",
+      "title": "Use realistic seeded mock data (categories, vendors, products) to demonstrate all sections and states (including Verified vs non-Verified vendors and New vs Used products) without requiring backend integration.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-landing-page-header-to-include-a-small-circular-account-login-icon-button-in-the-top-left-while-keeping-the-location-picker-central-pill-shaped-search-bar-and-the-top-right-premium-switch-to-vendor-toggle",
+      "title": "Update the landing page header to include a small circular Account/Login icon button in the top-left, while keeping the location picker, central pill-shaped search bar, and the top-right premium “Switch to Vendor” toggle.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-change-user-facing-search-placeholder-text-to-find-services-or-products-in-the-header-search-bar-and-keep-the-header-search-input-visually-consistent-with-the-gen-z-glass-pill-style",
+      "title": "Change user-facing search placeholder text to “Find Services or Products” in the header search bar, and keep the header search input visually consistent with the Gen‑Z glass/pill style.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-hero-section-headline-to-professional-events-pocket-friendly-prices-and-ensure-the-hero-area-matches-the-updated-gen-z-visual-style-deep-royal-blue-white-bento-spacing-glassmorphism-accents",
+      "title": "Update the Hero section headline to “Professional Events, Pocket-Friendly Prices.” and ensure the hero area matches the updated Gen‑Z visual style (deep royal blue + white, bento spacing, glassmorphism accents).",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-service-category-grid-to-use-exactly-these-12-labels-and-only-these-12-each-rendered-as-equal-sized-aesthetic-icons-with-thin-line-borders-laid-out-as-a-3x4-or-4x3-grid-on-mobile-so-it-does-not-look-cluttered-venues-catering-decor-tent-house-cooling-sound-dj-lighting-manpower-photo-video-mehendi-disposables-transport",
+      "title": "Update the service/category grid to use exactly these 12 labels (and only these 12), each rendered as equal-sized aesthetic icons with thin-line borders, laid out as a 3x4 (or 4x3) grid on mobile so it does not look cluttered: Venues, Catering, Decor, Tent House, Cooling, Sound/DJ, Lighting, Manpower, Photo/Video, Mehendi, Disposables, Transport.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-single-whatsapp-floating-action-button-with-a-bottom-right-stacked-fab-a-primary-large-circular-whatsapp-chat-button-at-the-bottom-and-a-smaller-circular-budget-calculator-button-directly-above-it-the-budget-calculator-fab-must-be-visually-distinct-e-g-softer-grey-lighter-blue-from-the-whatsapp-action-button",
+      "title": "Replace the single WhatsApp floating action button with a bottom-right stacked FAB: a primary large circular WhatsApp Chat button at the bottom and a smaller circular Budget Calculator button directly above it. The Budget Calculator FAB must be visually distinct (e.g., softer grey/lighter blue) from the WhatsApp action button.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-change-the-budget-calculator-experience-from-an-in-page-section-to-a-glassmorphic-modal-overlay-that-opens-when-the-user-taps-the-floating-budget-calculator-button-and-remove-the-in-page-budget-calculator-section-from-the-landing-page-flow",
+      "title": "Change the Budget Calculator experience from an in-page section to a glassmorphic modal overlay that opens when the user taps the floating Budget Calculator button, and remove the in-page Budget Calculator section from the landing page flow.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-budget-calculator-modal-as-a-multi-step-flow-with-1-a-progress-bar-at-the-top-2-a-step-for-event-type-selection-birthday-private-party-wedding-engagement-religious-community-event-corporate-other-3-a-step-for-guest-count-using-a-sleek-vertical-slider-4-a-step-for-selecting-needed-services-using-the-top-12-service-icons-selected-state-uses-a-neon-accent-glow-5-a-step-for-choosing-quality-tier-budget-standard-premium-and-6-a-result-screen-showing-total-estimate-range-and-a-cost-breakdown-donut-chart-plus-a-primary-cta-button-labeled-book-these-vendors-now",
+      "title": "Implement the Budget Calculator modal as a multi-step flow with (1) a progress bar at the top, (2) a step for event type selection (Birthday/Private Party, Wedding/Engagement, Religious/Community Event, Corporate/Other), (3) a step for guest count using a sleek vertical slider, (4) a step for selecting needed services using the Top 12 service icons (selected state uses a neon accent glow), (5) a step for choosing quality tier (Budget/Standard/Premium), and (6) a result screen showing total estimate range and a cost breakdown donut chart, plus a primary CTA button labeled “Book These Vendors Now”.",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-about-us-story-section-on-the-landing-page-using-editorial-typography-and-high-white-space-and-include-the-provided-story-copy-in-english-apply-a-script-font-accent-specifically-to-the-phrase-one-verified-vendor-at-a-time",
+      "title": "Add an “About Us” story section on the landing page using editorial typography and high white space, and include the provided story copy in English. Apply a script font accent specifically to the phrase “one verified vendor at a time”.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-footer-to-include-minimalist-links-for-vendor-terms-conditions-and-legal-vendor-terms-conditions-must-display-inline-section-or-linked-modal-section-the-5-core-vendor-rules-provided-by-the-user-verification-quality-price-promise-service-guarantee-commission-payments-olx-rule",
+      "title": "Update the footer to include minimalist links for “Vendor Terms & Conditions” and “Legal”. “Vendor Terms & Conditions” must display (inline section or linked modal/section) the 5 core vendor rules provided by the user (Verification & Quality, Price Promise, Service Guarantee, Commission & Payments, OLX Rule).",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-the-updated-vendoora-visual-style-consistently-across-the-landing-page-deep-royal-blue-002366-white-palette-glassmorphism-for-navigation-overlays-bento-grid-spacing-and-32px-corner-radius-for-cards-and-pill-ui-elements-update-typography-to-use-clash-display-for-headings-and-poppins-for-body-while-keeping-user-facing-text-in-english",
+      "title": "Apply the updated VENDOORA visual style consistently across the landing page: Deep Royal Blue (#002366) + white palette, glassmorphism for navigation overlays, bento-grid spacing, and 32px corner radius for cards and pill UI elements; update typography to use Clash Display for headings and Poppins for body, while keeping user-facing text in English.",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-vendor-onboarding-flow-ui-in-dark-mode-separate-from-the-user-light-mode-landing-page-with-a-multi-step-layout-a-verification-progress-bar-that-fills-as-steps-are-completed-large-bento-box-glassmorphic-input-fields-a-drag-and-drop-photo-upload-zone-with-a-camera-icon-and-neon-green-accent-styling-for-verified-indicators",
+      "title": "Create a vendor onboarding flow UI in dark mode (separate from the user light mode landing page) with a multi-step layout, a “Verification Progress Bar” that fills as steps are completed, large bento-box glassmorphic input fields, a drag-and-drop photo upload zone with a camera icon, and neon green accent styling for “Verified” indicators.",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-sticky-header-the-landing-page-header-container-to-be-taller-and-more-premium-and-add-vendoora-brand-identity-in-the-top-left-render-a-minimalist-vendoora-logo-mark-and-the-text-vendoora-with-the-existing-circular-account-login-icon-positioned-immediately-to-the-right-of-the-logo-name-keep-the-central-pill-location-picker-search-input-with-placeholder-find-services-or-products-and-the-top-right-switch-to-vendor-toggle-present-and-usable",
+      "title": "Update the sticky header (the landing page header container) to be taller and more premium, and add VENDOORA brand identity in the top-left: render a minimalist VENDOORA logo mark and the text “VENDOORA”, with the existing circular Account/Login icon positioned immediately to the right of the logo/name. Keep the central pill (Location Picker + Search input with placeholder “Find Services or Products”) and the top-right “Switch to Vendor” toggle present and usable.",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-refine-the-service-bento-grid-tiles-in-the-hero-section-the-category-grid-container-to-feel-more-designer-and-less-bulky-apply-subtle-glass-frosting-soft-outer-glow-and-maintain-a-32px-corner-radius-adjust-internal-spacing-and-typography-for-a-premium-bento-feel-also-change-the-interaction-so-the-tile-can-include-a-smaller-pill-shaped-thin-border-action-button-within-each-tile-instead-of-the-entire-tile-feeling-like-a-single-large-button-and-ensure-the-small-button-is-visually-consistent-across-all-12-tiles",
+      "title": "Refine the Service Bento-Grid tiles in the hero section (the category grid container) to feel more “designer” and less bulky: apply subtle glass-frosting, soft outer glow, and maintain a 32px corner radius; adjust internal spacing and typography for a premium bento feel. Also change the interaction so the tile can include a smaller, pill-shaped, thin-border action button within each tile (instead of the entire tile feeling like a single large button), and ensure the small button is visually consistent across all 12 tiles.",
+      "reqIds": [
+        "REQ-22"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-keep-the-hero-section-s-category-imagery-aesthetic-high-fidelity-3d-by-ensuring-each-of-the-12-categories-uses-a-cohesive-set-of-3d-style-icon-images-static-images-are-acceptable-with-consistent-framing-and-lighting",
+      "title": "Keep the hero section’s category imagery “aesthetic, high-fidelity 3D” by ensuring each of the 12 categories uses a cohesive set of 3D-style icon images (static images are acceptable) with consistent framing and lighting.",
+      "reqIds": [
+        "REQ-23"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-any-user-facing-olx-style-marketplace-phrasing-with-more-professional-terminology-while-keeping-the-same-marketplace-functionality-and-layout-update-the-marketplace-section-s-heading-and-supporting-description-copy-accordingly-e-g-secondary-market-managed-inventory-style-wording-and-ensure-all-user-facing-text-remains-in-english",
+      "title": "Replace any user-facing “OLX-style” marketplace phrasing with more professional terminology while keeping the same marketplace functionality and layout. Update the marketplace section’s heading and supporting description copy accordingly (e.g., “Secondary Market” / “Managed Inventory” style wording) and ensure all user-facing text remains in English.",
+      "reqIds": [
+        "REQ-24"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-landing-page-header-wordmark-cluster-to-remove-the-logo-icon-image-and-render-only-the-text-wordmark-vendoora-in-the-top-left-using-the-existing-heading-font-clash-display-in-an-ultra-bold-style-with-a-left-to-right-text-gradient-from-deep-royal-blue-to-electric-purple-keep-the-small-circular-account-login-icon-adjacent-to-the-brand-name",
+      "title": "Update the landing page header wordmark cluster to remove the logo icon image and render only the text wordmark “VENDOORA” in the top-left using the existing heading font (Clash Display) in an ultra-bold style with a left-to-right text gradient from Deep Royal Blue to Electric Purple; keep the small circular Account/Login icon adjacent to the brand name.",
+      "reqIds": [
+        "REQ-25"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-make-the-landing-page-header-bar-taller-and-more-premium-with-a-glassmorphic-frosted-glass-treatment-that-includes-a-subtle-chrome-silver-blur-effect-while-keeping-the-existing-center-location-picker-search-pill-and-the-right-side-vendor-mode-toggle-usable-on-both-desktop-and-mobile",
+      "title": "Make the landing page header bar taller and more premium with a glassmorphic frosted-glass treatment that includes a subtle chrome/silver blur effect while keeping the existing center location picker + search pill and the right-side Vendor Mode toggle usable on both desktop and mobile.",
+      "reqIds": [
+        "REQ-26"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-vendor-mode-toggle-styling-so-that-when-active-it-shows-a-visible-neon-glow-effect-while-retaining-accessible-contrast-and-clear-on-off-state",
+      "title": "Update the Vendor Mode toggle styling so that when active it shows a visible neon glow effect (while retaining accessible contrast and clear on/off state).",
+      "reqIds": [
+        "REQ-27"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-shift-the-landing-page-base-background-away-from-plain-white-to-soft-cream-fcfbf7-or-a-light-lavender-grey-and-add-subtle-blurry-mesh-gradient-blobs-in-background-corners-using-soft-pink-peach-teal-tones-to-create-a-pinterest-style-depth-effect",
+      "title": "Shift the landing page base background away from plain white to Soft Cream (#FCFBF7) or a light lavender-grey, and add subtle blurry mesh-gradient blobs in background corners using soft pink/peach/teal tones to create a Pinterest-style depth effect.",
+      "reqIds": [
+        "REQ-28"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-the-requested-accent-palette-across-existing-ui-elements-electric-cobalt-for-primary-action-buttons-sunset-orange-for-new-used-badges-soft-mint-for-verified-status-indicators-and-holographic-silver-for-hover-effects-borders-highlights-while-keeping-user-facing-text-in-english",
+      "title": "Apply the requested accent palette across existing UI elements: Electric Cobalt for primary action buttons, Sunset Orange for New/Used badges, Soft Mint for Verified status indicators, and Holographic Silver for hover effects (borders/highlights), while keeping user-facing text in English.",
+      "reqIds": [
+        "REQ-29"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-hero-section-headline-typography-and-copy-so-it-reads-exactly-plan-your-events-pocket-friendly-prices-and-is-rendered-with-a-split-typographic-treatment-plan-your-events-in-bold-sans-heading-style-and-pocket-friendly-prices-in-a-contrasting-high-end-italic-serif-style-keep-the-supporting-sub-text-find-trusted-vendors-and-quality-products-for-your-perfect-event",
+      "title": "Update the Hero section headline typography and copy so it reads exactly “Plan Your Events, Pocket-Friendly Prices.” and is rendered with a split typographic treatment: “Plan Your Events” in bold sans/heading style and “Pocket-Friendly Prices” in a contrasting high-end italic serif style; keep the supporting sub-text “Find trusted vendors and quality products for your perfect event.”",
+      "reqIds": [
+        "REQ-30"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-refactor-the-service-category-bento-grid-into-a-clean-symmetrical-4x3-layout-12-tiles-using-medium-sized-boxes-with-32px-corner-radius-give-each-tile-a-subtle-holographic-iridescent-gradient-border-and-retain-tiny-sleek-pill-shaped-glassmorphic-buttons-inside-each-tile",
+      "title": "Refactor the service category bento grid into a clean, symmetrical 4x3 layout (12 tiles) using medium-sized boxes with 32px corner radius; give each tile a subtle holographic/iridescent gradient border and retain tiny, sleek, pill-shaped glassmorphic buttons inside each tile.",
+      "reqIds": [
+        "REQ-31"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-hover-micro-interactions-to-the-service-icons-so-they-feel-like-3d-animated-glass-icons-icons-should-subtly-move-tilt-float-on-hover-purely-client-side-animation-while-continuing-to-use-the-existing-cohesive-3d-style-icon-images-for-the-12-categories",
+      "title": "Add hover micro-interactions to the service icons so they feel like “3D animated glass icons”: icons should subtly move/tilt/float on hover (purely client-side animation), while continuing to use the existing cohesive 3D-style icon images for the 12 categories.",
+      "reqIds": [
+        "REQ-32"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-floating-bottom-right-stacked-fab-styling-so-the-whatsapp-button-uses-a-vibrant-neon-green-whatsapp-icon-with-a-pulsing-shadow-effect-and-the-smaller-budget-calculator-button-above-it-uses-a-holographic-silver-styling-that-is-clearly-distinct-from-the-whatsapp-fab",
+      "title": "Update the floating bottom-right stacked FAB styling so the WhatsApp button uses a vibrant neon-green WhatsApp icon with a pulsing shadow effect, and the smaller Budget Calculator button above it uses a holographic silver styling that is clearly distinct from the WhatsApp FAB.",
+      "reqIds": [
+        "REQ-33"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-new-vendor-mode-command-center-dashboard-ui-dark-mode-styled-with-deep-charcoal-121212-base-neon-purple-6366f1-accents-chrome-silver-borders-heavy-glassmorphism-clash-display-headers-and-monospace-numerals-for-metrics-update-the-vendor-mode-toggle-flow-so-switching-to-vendor-mode-opens-this-dashboard-instead-of-the-current-vendor-onboarding-form",
+      "title": "Implement a new Vendor Mode “Command Center” dashboard UI (dark-mode) styled with Deep Charcoal (#121212) base, Neon Purple (#6366F1) accents, chrome/silver borders, heavy glassmorphism, Clash Display headers, and monospace numerals for metrics; update the Vendor Mode toggle flow so switching to Vendor Mode opens this dashboard instead of the current vendor onboarding form.",
+      "reqIds": [
+        "REQ-34"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-vendor-command-center-top-navigation-controls-a-back-to-user-mode-glassmorphic-arrow-button-in-the-top-left-with-a-soft-glow-effect-and-an-accepting-bookings-live-status-toggle-in-the-top-right-that-glows-neon-mint-when-active",
+      "title": "Add Vendor Command Center top navigation controls: a “Back to User Mode” glassmorphic arrow button in the top-left with a soft glow effect, and an “Accepting Bookings” live status toggle in the top-right that glows Neon Mint when active.",
+      "reqIds": [
+        "REQ-35"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-bento-style-analytics-top-row-on-the-vendor-command-center-with-1-a-monthly-earnings-card-that-includes-a-simple-holographic-line-graph-visualization-2-an-active-inquiries-card-with-a-pulsing-notification-badge-and-3-a-rating-card-with-star-rating-and-a-top-rated-badge-when-rating-is-above-4-5",
+      "title": "Create a bento-style analytics top row on the Vendor Command Center with: (1) a “Monthly Earnings” card that includes a simple holographic line graph visualization, (2) an “Active Inquiries” card with a pulsing notification badge, and (3) a rating card with star rating and a “Top Rated” badge when rating is above 4.5.",
+      "reqIds": [
+        "REQ-36"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-inventory-feed-section-in-the-vendor-command-center-that-displays-high-fidelity-inventory-cards-e-g-premium-white-sofas-50-units-and-includes-a-real-time-rate-control-slider-to-adjust-hourly-daily-rates-ui-only-no-backend-persistence-required",
+      "title": "Add an “Inventory Feed” section in the Vendor Command Center that displays high-fidelity inventory cards (e.g., “Premium White Sofas — 50 units”) and includes a real-time rate control slider to adjust “Hourly/Daily Rates” (UI-only; no backend persistence required).",
+      "reqIds": [
+        "REQ-37"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-vibe-reels-experience-a-on-the-user-side-render-a-vibe-reels-section-that-looks-like-an-instagram-story-feed-for-15-second-vertical-videos-ui-only-with-placeholder-thumbnails-and-b-in-the-vendor-command-center-add-a-vibe-reels-manager-section-to-upload-manage-15-second-vertical-video-items-ui-only-no-real-upload-storage-required",
+      "title": "Add a “Vibe Reels” experience: (a) on the user side, render a Vibe Reels section that looks like an Instagram Story feed for 15-second vertical videos (UI-only with placeholder thumbnails), and (b) in the Vendor Command Center, add a “Vibe Reels Manager” section to upload/manage 15-second vertical video items (UI-only; no real upload/storage required).",
+      "reqIds": [
+        "REQ-38"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-secondary-market-seller-suite-area-within-the-vendor-command-center-that-includes-a-listing-portal-ui-for-used-event-gear-a-condition-grading-dropdown-with-options-mint-excellent-good-fair-and-a-smart-pricing-field-that-shows-an-ai-suggested-price-value-computed-via-a-deterministic-heuristic-no-external-ai-llm-integrations",
+      "title": "Add a “Secondary Market Seller Suite” area within the Vendor Command Center that includes a listing portal UI for used event gear, a condition grading dropdown with options: Mint, Excellent, Good, Fair, and a smart pricing field that shows an “AI-suggested price” value computed via a deterministic heuristic (no external AI/LLM integrations).",
+      "reqIds": [
+        "REQ-39"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-order-logistics-tracking-section-in-the-vendor-command-center-that-includes-a-vertical-timeline-view-for-upcoming-events-a-2-hour-countdown-timer-for-the-next-event-that-turns-red-when-within-2-hours-and-an-otp-verification-input-to-confirm-service-completion-ui-only-no-funds-release-or-backend-verification",
+      "title": "Add an “Order & Logistics Tracking” section in the Vendor Command Center that includes: a vertical timeline view for upcoming events, a “2-hour countdown” timer for the next event that turns red when within 2 hours, and an OTP verification input to confirm “Service Completion” (UI-only; no funds release or backend verification).",
+      "reqIds": [
+        "REQ-40"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Header with GPS-based location picker, search bar (Services/Products), and 'Switch to Vendor Mode' toggle",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Hero section with 'Plan your Event' headline, search UI, and a grid of 12 event categories (e.g., Catering, Tent House, Venues)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Marketplace section (OLX-style) with horizontal scroll 'Buy/Sell Event Gear' and product cards (price, condition New/Used, location)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Vendor card design including Verified badge, star rating, starting price, and distance in KM",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Feature highlight: Budget Calculator widget",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Feature highlight: WhatsApp Chat quick-action button",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Add small minimalist Account/Login icon/button in the top-left of the header",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Add an 'About Us / Story' trust-building section with editorial typography and high white space",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Add footer links for 'Vendor Terms & Conditions' and 'Legal' (minimalist) and include the 5 core vendor rules content",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Update Budget Calculator to open as a glassmorphic modal overlay (multi-step flow with progress bar, guest slider, result breakdown donut chart, and 'Book These Vendors Now' CTA) launched from a small floating icon above WhatsApp",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Apply Gen-Z visual system updates: deep royal blue + white palette, glassmorphism overlays, bento-grid spacing, 32px corner radii, Clash Display headings + Poppins body, flat-3D icons, script accent for a key phrase",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Design a vendor onboarding flow in dark mode with bento-box glassmorphic inputs, verification progress bar, drag-and-drop photo upload, and neon-green verified indicators",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Enlarge header height and add VENDOORA name + minimalist logo in the top-left (Account/Login icon adjacent), while keeping location+search pill and Vendor Mode toggle",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Refine service bento-grid UI: make inner buttons smaller, pill-shaped, thin-border, more designer; add subtle glass frosting/outer glow to 32px tiles",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Replace 'OLX' references in UI/copy with professional terminology (e.g., 'Secondary Market', 'Managed Inventory') while keeping the same marketplace functionality",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-16",
+      "summary": "Add Vendor Mode high-end dashboard elements: 'Back to User Mode' navigation, Live Analytics card (mini graph), Inventory Manager listing UI, and 15-sec vertical 'Vibe Reels' upload zone",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-17",
+      "summary": "Update hero copy to 'Plan Your Events, Pocket-Friendly Prices.' with supporting subtext about trusted vendors/quality products",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-18",
+      "summary": "Upgrade category visuals from flat icons to high-fidelity/animated 3D category imagery within the 12-tile bento grid (while preserving the 12 fixed categories)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-19",
+      "summary": "Replace top-left logo icon with gradient VENDOORA wordmark (ultra-bold stylized serif/extended sans) in tall chrome/silver glassmorphic header; keep Account icon adjacent and add neon glow to active Vendor toggle",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-20",
+      "summary": "Adopt multi-color aesthetic background: soft cream (#FCFBF7) or light lavender-grey base with subtle blurry mesh gradients (pink/peach/teal) and accent colors for actions/badges/verified/hover (electric cobalt, sunset orange, soft mint, holographic silver)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-21",
+      "summary": "Upgrade service bento grid to a clean symmetrical 4x3 layout with holographic/iridescent gradient borders, 3D animated glass service icons with hover motion, and tiny pill-shaped glassmorphic buttons inside each tile",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-22",
+      "summary": "Vendor Mode ‘Command Center’ dashboard (dark charcoal + neon purple) including Back to User Mode arrow, ‘Accepting Bookings’ live toggle, bento analytics cards (earnings graph, inquiries, rating/top-rated), advanced inventory feed + rate slider, secondary-market seller suite (condition grading + AI-suggested pricing), and order/logistics tracking (timeline, 2-hour countdown, OTP completion verification)",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "VENDOORA",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

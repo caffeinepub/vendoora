@@ -1,0 +1,346 @@
+{
+  "kind": "build_request",
+  "title": "Apply Pinterest mesh + chrome-glass Gen‑Z identity, upgrade service grid visuals, and add Vendor Command Center dashboard",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-25",
+      "text": "Update the landing page header wordmark cluster to remove the logo icon image and render only the text wordmark “VENDOORA” in the top-left using the existing heading font (Clash Display) in an ultra-bold style with a left-to-right text gradient from Deep Royal Blue to Electric Purple; keep the small circular Account/Login icon adjacent to the brand name.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Remove the logo icon. Place the word VENDOORA in the top-left...",
+          "Apply a Text-Gradient to the word \"VENDOORA\" (moving from Deep Royal Blue to Electric Purple).",
+          "Place a small circular login icon adjacent to the brand name."
+        ]
+      },
+      "acceptanceCriteria": [
+        "The header no longer renders the logo-mark image (e.g., no <img> logo in the left cluster).",
+        "The word “VENDOORA” is displayed as gradient text (not a solid color) transitioning from Deep Royal Blue to Electric Purple.",
+        "The Account/Login icon button remains visible and is positioned immediately next to the wordmark on the left side of the header."
+      ]
+    },
+    {
+      "id": "REQ-26",
+      "text": "Make the landing page header bar taller and more premium with a glassmorphic frosted-glass treatment that includes a subtle chrome/silver blur effect while keeping the existing center location picker + search pill and the right-side Vendor Mode toggle usable on both desktop and mobile.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Header Bar: Tall, glassmorphic (frosted glass) header with a subtle Chrome/Silver blur effect.",
+          "Use a tall, glassmorphic header with a silver blur effect."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Header height/vertical padding is visibly increased compared to the current implementation while remaining sticky/fixed.",
+        "Header background uses a frosted glass effect with a silver/chrome-tinted blur (glassmorphism) and does not reduce readability of controls.",
+        "Location picker, search input (placeholder remains “Find Services or Products”), Account icon, and Vendor toggle remain functional and responsive at mobile breakpoints."
+      ]
+    },
+    {
+      "id": "REQ-27",
+      "text": "Update the Vendor Mode toggle styling so that when active it shows a visible neon glow effect (while retaining accessible contrast and clear on/off state).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Keep the 'Account' icon and 'Switch to Vendor' toggle, but give the toggle a Neon Glow when active.",
+          "give the toggle a Neon Glow when active."
+        ]
+      },
+      "acceptanceCriteria": [
+        "When Vendor Mode is enabled, the toggle control has a distinct neon glow effect that is not present when disabled.",
+        "The toggle remains keyboard operable and its state remains clearly indicated."
+      ]
+    },
+    {
+      "id": "REQ-28",
+      "text": "Shift the landing page base background away from plain white to Soft Cream (#FCFBF7) or a light lavender-grey, and add subtle blurry mesh-gradient blobs in background corners using soft pink/peach/teal tones to create a Pinterest-style depth effect.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Base: Instead of plain white, use a Soft Cream (#FCFBF7) or Light Lavender-Grey.",
+          "Add subtle, blurry Mesh Gradients in the background corners (Soft Pinks, Peaches, and Teals)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Primary page background renders as Soft Cream (#FCFBF7) or a close light lavender-grey and is consistent across the landing page.",
+        "At least 2–4 subtle, blurred mesh-gradient elements are visible in page corners/edges without interfering with text legibility.",
+        "Mesh gradients are decorative only and do not break scrolling performance on typical mobile devices."
+      ]
+    },
+    {
+      "id": "REQ-29",
+      "text": "Apply the requested accent palette across existing UI elements: Electric Cobalt for primary action buttons, Sunset Orange for New/Used badges, Soft Mint for Verified status indicators, and Holographic Silver for hover effects (borders/highlights), while keeping user-facing text in English.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Accent Colors: * Electric Cobalt (Action buttons)\n\nSunset Orange (New/Used badges)\n\nSoft Mint (Verified status)\n\nHolographic Silver (Hover effects)",
+          "Use English for any user-facing text in the build request."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Primary action buttons visually use an Electric Cobalt accent (or equivalent token) rather than the existing primary color styling.",
+        "Product condition badges visually use Sunset Orange for emphasis (while still indicating New vs Used in text).",
+        "Verified indicators (badges/labels) visually use Soft Mint styling.",
+        "Hover/focus states on interactive cards/tiles include a holographic-silver style highlight/border effect."
+      ]
+    },
+    {
+      "id": "REQ-30",
+      "text": "Update the Hero section headline typography and copy so it reads exactly “Plan Your Events, Pocket-Friendly Prices.” and is rendered with a split typographic treatment: “Plan Your Events” in bold sans/heading style and “Pocket-Friendly Prices” in a contrasting high-end italic serif style; keep the supporting sub-text “Find trusted vendors and quality products for your perfect event.”",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Main Headline: \"Plan Your Events, Pocket-Friendly Prices.\"",
+          "make \"Plan Your Events\" bold and \"Pocket-Friendly Prices\" in a stylish, high-end Italic Serif for contrast.",
+          "Sub-text: \"Find trusted vendors and quality products for your perfect event.\""
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero headline text matches exactly: “Plan Your Events, Pocket-Friendly Prices.”",
+        "The headline is visually split into two styles: the first phrase bold (sans/heading) and the second phrase uses an italic serif style.",
+        "Hero supporting sub-text matches exactly and ends with a period: “Find trusted vendors and quality products for your perfect event.”"
+      ]
+    },
+    {
+      "id": "REQ-31",
+      "text": "Refactor the service category bento grid into a clean, symmetrical 4x3 layout (12 tiles) using medium-sized boxes with 32px corner radius; give each tile a subtle holographic/iridescent gradient border and retain tiny, sleek, pill-shaped glassmorphic buttons inside each tile.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Layout: 12 Medium-sized boxes in a clean 4x3 grid.",
+          "Each box should have a Subtle Gradient Border (Holographic/Iridescent style).",
+          "Buttons: Inside the boxes, keep buttons tiny, sleek, and pill-shaped with Glassmorphic backgrounds.",
+          "Use a 32px corner radius for all elements"
+        ]
+      },
+      "acceptanceCriteria": [
+        "On desktop widths, the service grid renders as 4 columns by 3 rows (12 tiles total).",
+        "Each tile has a holographic/iridescent-looking gradient border and a 32px corner radius.",
+        "Each tile contains a small pill-shaped glassmorphic action button (e.g., “Explore”) that remains consistent across all 12 tiles."
+      ]
+    },
+    {
+      "id": "REQ-32",
+      "text": "Add hover micro-interactions to the service icons so they feel like “3D animated glass icons”: icons should subtly move/tilt/float on hover (purely client-side animation), while continuing to use the existing cohesive 3D-style icon images for the 12 categories.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Animations: Use 3D Animated Glass Icons for each service (Venues, Catering, etc.) that move slightly on hover."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hovering a service tile causes its icon to animate subtly (e.g., translate/rotate/scale) and return to rest when not hovered.",
+        "No new categories are added and the existing 12 category icon assets remain the source imagery.",
+        "Animations do not block clicks/taps and do not cause layout shift."
+      ]
+    },
+    {
+      "id": "REQ-33",
+      "text": "Update the floating bottom-right stacked FAB styling so the WhatsApp button uses a vibrant neon-green WhatsApp icon with a pulsing shadow effect, and the smaller Budget Calculator button above it uses a holographic silver styling that is clearly distinct from the WhatsApp FAB.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Bottom Circle (Chat): Vibrant Neon-Green WhatsApp icon with a pulsing shadow.",
+          "Top Circle (Calculator): A smaller, Holographic Silver circular icon for the Budget Calculator floating above the chat."
+        ]
+      },
+      "acceptanceCriteria": [
+        "The bottom WhatsApp FAB appears neon-green and has a visible pulsing shadow/halo animation.",
+        "The top calculator FAB uses a holographic-silver visual treatment and remains smaller than the WhatsApp FAB.",
+        "The two FABs remain stacked bottom-right, and the calculator FAB still opens the existing budget calculator modal."
+      ]
+    },
+    {
+      "id": "REQ-34",
+      "text": "Implement a new Vendor Mode “Command Center” dashboard UI (dark-mode) styled with Deep Charcoal (#121212) base, Neon Purple (#6366F1) accents, chrome/silver borders, heavy glassmorphism, Clash Display headers, and monospace numerals for metrics; update the Vendor Mode toggle flow so switching to Vendor Mode opens this dashboard instead of the current vendor onboarding form.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Dashboard: Dark-mode version using Deep Charcoal with Neon Purple accents.",
+          "The Dashboard Architecture (The \"Command Center\")",
+          "Color Palette: Deep Charcoal (#121212) base with Neon Electric Purple (#6366F1) accents for data points and Silver Chrome for borders.",
+          "Typography: Use 'Clash Display' (Bold) for headers and 'Monospace' fonts for numbers/earnings"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Switching to Vendor Mode routes/views to a new dashboard page/view (not the current multi-step onboarding form).",
+        "Vendor dashboard renders in dark-mode with Deep Charcoal base, Neon Purple accent highlights, and visible glassmorphism on key cards.",
+        "Dashboard uses Clash Display (or the existing heading font) for section headers and a monospace style for numeric KPIs."
+      ]
+    },
+    {
+      "id": "REQ-35",
+      "text": "Add Vendor Command Center top navigation controls: a “Back to User Mode” glassmorphic arrow button in the top-left with a soft glow effect, and an “Accepting Bookings” live status toggle in the top-right that glows Neon Mint when active.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Back to User Mode: A sleek, glassmorphic arrow button in the top-left to return to the consumer side.",
+          "Live Status Toggle: A prominent \"Accepting Bookings\" toggle in the top-right that glows Neon Mint when active."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Vendor dashboard shows a top-left back arrow control labeled “Back to User Mode” that returns to the user landing page.",
+        "Vendor dashboard shows a top-right toggle labeled “Accepting Bookings”.",
+        "When “Accepting Bookings” is enabled, the toggle has a visible Neon Mint glow; when disabled, the glow is not shown."
+      ]
+    },
+    {
+      "id": "REQ-36",
+      "text": "Create a bento-style analytics top row on the Vendor Command Center with: (1) a “Monthly Earnings” card that includes a simple holographic line graph visualization, (2) an “Active Inquiries” card with a pulsing notification badge, and (3) a rating card with star rating and a “Top Rated” badge when rating is above 4.5.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Bento-Style Analytics (Top Row): * Revenue Card: ... \"Monthly Earnings\" with a stylish holographic line graph.",
+          "Lead Counter: ... \"Active Inquiries\" with a pulsing notification badge.",
+          "Rating Card: Displays the vendor's star rating with a \"Top Rated\" badge if above 4.5."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Vendor dashboard renders three distinct analytics cards in a bento row layout on typical desktop widths and stacks appropriately on mobile.",
+        "The “Monthly Earnings” card contains a visible line graph element (mock visualization is acceptable).",
+        "The “Active Inquiries” card displays a numeric count and a pulsing badge indicator.",
+        "The rating card shows a star rating and conditionally shows “Top Rated” when rating > 4.5."
+      ]
+    },
+    {
+      "id": "REQ-37",
+      "text": "Add an “Inventory Feed” section in the Vendor Command Center that displays high-fidelity inventory cards (e.g., “Premium White Sofas — 50 units”) and includes a real-time rate control slider to adjust “Hourly/Daily Rates” (UI-only; no backend persistence required).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "The \"Inventory Feed\": ... high-fidelity cards ... (e.g., \"Premium White Sofas - 50 units\").",
+          "Price Control: A handy, real-time slider to adjust \"Hourly/Daily Rates\" instantly."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Inventory section renders a list/grid of inventory item cards with item name and units.",
+        "A slider control exists to adjust a displayed rate value for hourly/daily pricing and updates immediately on interaction.",
+        "No backend calls are required; behavior can be driven by local state/mock data."
+      ]
+    },
+    {
+      "id": "REQ-38",
+      "text": "Add a “Vibe Reels” experience: (a) on the user side, render a Vibe Reels section that looks like an Instagram Story feed for 15-second vertical videos (UI-only with placeholder thumbnails), and (b) in the Vendor Command Center, add a “Vibe Reels Manager” section to upload/manage 15-second vertical video items (UI-only; no real upload/storage required).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Vibe Reels: A section for 15-second vertical videos, styled like an Instagram Story feed.",
+          "Vibe Reels Manager: A dedicated section to upload and manage 15-second portfolio videos, styled like an Instagram Story grid."
+        ]
+      },
+      "acceptanceCriteria": [
+        "User landing page includes a Vibe Reels section styled like a story tray (horizontal feed of vertical tiles).",
+        "Vendor dashboard includes a Vibe Reels Manager section showing a grid/tray of reel items plus an “Add/Upload” UI affordance.",
+        "All reels are mock/placeholder content; no backend or external video services are required."
+      ]
+    },
+    {
+      "id": "REQ-39",
+      "text": "Add a “Secondary Market Seller Suite” area within the Vendor Command Center that includes a listing portal UI for used event gear, a condition grading dropdown with options: Mint, Excellent, Good, Fair, and a smart pricing field that shows an “AI-suggested price” value computed via a deterministic heuristic (no external AI/LLM integrations).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Listing Portal: A professional interface to list \"Used Event Gear\" for sale.",
+          "Condition Grading: ... dropdown ... Mint, Excellent, Good, or Fair.",
+          "Smart Pricing: An AI-suggested price feature based on the item's age and condition."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Vendor dashboard includes a seller listing UI with fields sufficient to represent a used gear listing (name, condition, price at minimum).",
+        "Condition dropdown shows exactly: Mint, Excellent, Good, Fair.",
+        "An “AI-suggested price” value is displayed and updates based on entered age/condition using a local heuristic; no network calls to AI services occur."
+      ]
+    },
+    {
+      "id": "REQ-40",
+      "text": "Add an “Order & Logistics Tracking” section in the Vendor Command Center that includes: a vertical timeline view for upcoming events, a “2-hour countdown” timer for the next event that turns red when within 2 hours, and an OTP verification input to confirm “Service Completion” (UI-only; no funds release or backend verification).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "The \"Timeline\" View: A vertical, aesthetic timeline for upcoming events.",
+          "2-Hour Countdown: ... timer ... turns red ... 2 hours before the start time.",
+          "OTP Verification: A sleek input box ... enter the user's OTP to confirm \"Service Completion\" and release funds."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Vendor dashboard renders a vertical timeline list of upcoming events (mock data acceptable).",
+        "A countdown component is displayed for the next event and changes to a red/emphasis style when within 2 hours of the event start time.",
+        "An OTP input UI is present with a clear label indicating it confirms “Service Completion”; submission can be UI-only (e.g., shows a success state locally)."
+      ]
+    }
+  ],
+  "constraints": [
+    "Frontend paths listed as immutable must not be edited: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, frontend/src/components/ui.",
+    "No GPS/geolocation integration is allowed; LocationPicker must remain a manual selector and any “Use current location” behavior must remain disabled/non-functional.",
+    "No external AI/LLM integrations may be added; any “AI-suggested price” must be a local deterministic heuristic.",
+    "Backend must remain a single Motoko actor in backend/main.mo; do not introduce additional backend services."
+  ],
+  "nonGoals": [
+    "Implementing real video hosting/upload/storage for Vibe Reels.",
+    "Implementing real payments/funds release tied to OTP verification.",
+    "Adding third-party authentication beyond Internet Identity.",
+    "Building real-time updates via WebSockets or push notifications."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

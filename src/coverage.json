@@ -1,0 +1,272 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-10T09:52:10.985Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 16,
+    "implemented": 16,
+    "items": [
+      {
+        "id": "REQ-25",
+        "summary": "Update the landing page header wordmark cluster to remove the logo icon image and render only the text wordmark “VENDOORA” in the top-left using the existing heading font (Clash Display) in an ultra-bold style with a left-to-right text gradient from Deep Royal Blue to Electric Purple; keep the small circular Account/Login icon adjacent to the brand name.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/vendoora/HeaderBar.tsx",
+          "frontend/src/index.css"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/vendoora/HeaderBar.tsx",
+          "frontend/src/index.css"
+        ]
+      },
+      {
+        "id": "REQ-26",
+        "summary": "Make the landing page header bar taller and more premium with a glassmorphic frosted-glass treatment that includes a subtle chrome/silver blur effect while keeping the existing center location picker + search pill and the right-side Vendor Mode toggle usable on both desktop and mobile.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/vendoora/HeaderBar.tsx",
+          "frontend/src/index.css"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/vendoora/HeaderBar.tsx",
+          "frontend/src/index.css"
+        ]
+      },
+      {
+        "id": "REQ-27",
+        "summary": "Update the Vendor Mode toggle styling so that when active it shows a visible neon glow effect (while retaining accessible contrast and clear on/off state).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/vendoora/HeaderBar.tsx",
+          "frontend/src/index.css"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/vendoora/HeaderBar.tsx",
+          "frontend/src/index.css"
+        ]
+      },
+      {
+        "id": "REQ-28",
+        "summary": "Shift the landing page base background away from plain white to Soft Cream (#FCFBF7) or a light lavender-grey, and add subtle blurry mesh-gradient blobs in background corners using soft pink/peach/teal tones to create a Pinterest-style depth effect.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/VendooraLandingPage.tsx",
+          "frontend/src/index.css"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/VendooraLandingPage.tsx",
+          "frontend/src/index.css"
+        ]
+      },
+      {
+        "id": "REQ-29",
+        "summary": "Apply the requested accent palette across existing UI elements: Electric Cobalt for primary action buttons, Sunset Orange for New/Used badges, Soft Mint for Verified status indicators, and Holographic Silver for hover effects (borders/highlights), while keeping user-facing text in English.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/index.css",
+          "frontend/tailwind.config.js",
+          "frontend/src/components/vendoora/ProductCard.tsx",
+          "frontend/src/components/vendoora/VendorCard.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/index.css",
+          "frontend/tailwind.config.js",
+          "frontend/src/components/vendoora/ProductCard.tsx",
+          "frontend/src/components/vendoora/VendorCard.tsx"
+        ]
+      },
+      {
+        "id": "REQ-30",
+        "summary": "Update the Hero section headline typography and copy so it reads exactly “Plan Your Events, Pocket-Friendly Prices.” and is rendered with a split typographic treatment: “Plan Your Events” in bold sans/heading style and “Pocket-Friendly Prices” in a contrasting high-end italic serif style; keep the supporting sub-text “Find trusted vendors and quality products for your perfect event.”",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/vendoora/HeroSection.tsx",
+          "frontend/src/index.css"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/vendoora/HeroSection.tsx",
+          "frontend/src/index.css"
+        ]
+      },
+      {
+        "id": "REQ-31",
+        "summary": "Refactor the service category bento grid into a clean, symmetrical 4x3 layout (12 tiles) using medium-sized boxes with 32px corner radius; give each tile a subtle holographic/iridescent gradient border and retain tiny, sleek, pill-shaped glassmorphic buttons inside each tile.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/vendoora/CategoryGrid.tsx",
+          "frontend/src/index.css"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/vendoora/CategoryGrid.tsx",
+          "frontend/src/index.css"
+        ]
+      },
+      {
+        "id": "REQ-32",
+        "summary": "Add hover micro-interactions to the service icons so they feel like “3D animated glass icons”: icons should subtly move/tilt/float on hover (purely client-side animation), while continuing to use the existing cohesive 3D-style icon images for the 12 categories.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/vendoora/CategoryGrid.tsx",
+          "frontend/src/index.css"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/vendoora/CategoryGrid.tsx",
+          "frontend/src/index.css"
+        ]
+      },
+      {
+        "id": "REQ-33",
+        "summary": "Update the floating bottom-right stacked FAB styling so the WhatsApp button uses a vibrant neon-green WhatsApp icon with a pulsing shadow effect, and the smaller Budget Calculator button above it uses a holographic silver styling that is clearly distinct from the WhatsApp FAB.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/vendoora/WhatsAppChatFab.tsx",
+          "frontend/tailwind.config.js",
+          "frontend/src/index.css"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/vendoora/WhatsAppChatFab.tsx",
+          "frontend/tailwind.config.js",
+          "frontend/src/index.css"
+        ]
+      },
+      {
+        "id": "REQ-34",
+        "summary": "Implement a new Vendor Mode “Command Center” dashboard UI (dark-mode) styled with Deep Charcoal (#121212) base, Neon Purple (#6366F1) accents, chrome/silver borders, heavy glassmorphism, Clash Display headers, and monospace numerals for metrics; update the Vendor Mode toggle flow so switching to Vendor Mode opens this dashboard instead of the current vendor onboarding form.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/VendorCommandCenterPage.tsx",
+          "frontend/src/App.tsx",
+          "frontend/src/index.css"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/VendorCommandCenterPage.tsx",
+          "frontend/src/App.tsx",
+          "frontend/src/index.css"
+        ]
+      },
+      {
+        "id": "REQ-35",
+        "summary": "Add Vendor Command Center top navigation controls: a “Back to User Mode” glassmorphic arrow button in the top-left with a soft glow effect, and an “Accepting Bookings” live status toggle in the top-right that glows Neon Mint when active.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/VendorCommandCenterPage.tsx",
+          "frontend/src/index.css"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/VendorCommandCenterPage.tsx",
+          "frontend/src/index.css"
+        ]
+      },
+      {
+        "id": "REQ-36",
+        "summary": "Create a bento-style analytics top row on the Vendor Command Center with: (1) a “Monthly Earnings” card that includes a simple holographic line graph visualization, (2) an “Active Inquiries” card with a pulsing notification badge, and (3) a rating card with star rating and a “Top Rated” badge when rating is above 4.5.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/vendoora/vendor/VendorAnalyticsRow.tsx",
+          "frontend/src/pages/VendorCommandCenterPage.tsx",
+          "frontend/src/index.css"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/vendoora/vendor/VendorAnalyticsRow.tsx",
+          "frontend/src/pages/VendorCommandCenterPage.tsx",
+          "frontend/src/index.css"
+        ]
+      },
+      {
+        "id": "REQ-37",
+        "summary": "Add an “Inventory Feed” section in the Vendor Command Center that displays high-fidelity inventory cards (e.g., “Premium White Sofas — 50 units”) and includes a real-time rate control slider to adjust “Hourly/Daily Rates” (UI-only; no backend persistence required).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/vendoora/vendor/InventoryFeed.tsx",
+          "frontend/src/pages/VendorCommandCenterPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/vendoora/vendor/InventoryFeed.tsx",
+          "frontend/src/pages/VendorCommandCenterPage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-38",
+        "summary": "Add a “Vibe Reels” experience: (a) on the user side, render a Vibe Reels section that looks like an Instagram Story feed for 15-second vertical videos (UI-only with placeholder thumbnails), and (b) in the Vendor Command Center, add a “Vibe Reels Manager” section to upload/manage 15-second vertical video items (UI-only; no real upload/storage required).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/vendoora/VibeReelsTray.tsx",
+          "frontend/src/pages/VendooraLandingPage.tsx",
+          "frontend/src/components/vendoora/vendor/VibeReelsManager.tsx",
+          "frontend/src/pages/VendorCommandCenterPage.tsx",
+          "frontend/src/index.css"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/vendoora/VibeReelsTray.tsx",
+          "frontend/src/pages/VendooraLandingPage.tsx",
+          "frontend/src/components/vendoora/vendor/VibeReelsManager.tsx",
+          "frontend/src/pages/VendorCommandCenterPage.tsx",
+          "frontend/src/index.css"
+        ]
+      },
+      {
+        "id": "REQ-39",
+        "summary": "Add a “Secondary Market Seller Suite” area within the Vendor Command Center that includes a listing portal UI for used event gear, a condition grading dropdown with options: Mint, Excellent, Good, Fair, and a smart pricing field that shows an “AI-suggested price” value computed via a deterministic heuristic (no external AI/LLM integrations).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/vendoora/vendor/aiPricing.ts",
+          "frontend/src/components/vendoora/vendor/SecondaryMarketSellerSuite.tsx",
+          "frontend/src/pages/VendorCommandCenterPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/vendoora/vendor/aiPricing.ts",
+          "frontend/src/components/vendoora/vendor/SecondaryMarketSellerSuite.tsx",
+          "frontend/src/pages/VendorCommandCenterPage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-40",
+        "summary": "Add an “Order & Logistics Tracking” section in the Vendor Command Center that includes: a vertical timeline view for upcoming events, a “2-hour countdown” timer for the next event that turns red when within 2 hours, and an OTP verification input to confirm “Service Completion” (UI-only; no funds release or backend verification).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/vendoora/vendor/OrderLogisticsTracking.tsx",
+          "frontend/src/pages/VendorCommandCenterPage.tsx",
+          "frontend/src/index.css"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/vendoora/vendor/OrderLogisticsTracking.tsx",
+          "frontend/src/pages/VendorCommandCenterPage.tsx",
+          "frontend/src/index.css"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/vendoora/CategoryGrid.tsx",
+    "frontend/src/components/vendoora/HeaderBar.tsx",
+    "frontend/src/components/vendoora/HeroSection.tsx",
+    "frontend/src/components/vendoora/ProductCard.tsx",
+    "frontend/src/components/vendoora/VendorCard.tsx",
+    "frontend/src/components/vendoora/VibeReelsTray.tsx",
+    "frontend/src/components/vendoora/WhatsAppChatFab.tsx",
+    "frontend/src/components/vendoora/vendor/InventoryFeed.tsx",
+    "frontend/src/components/vendoora/vendor/OrderLogisticsTracking.tsx",
+    "frontend/src/components/vendoora/vendor/SecondaryMarketSellerSuite.tsx",
+    "frontend/src/components/vendoora/vendor/VendorAnalyticsRow.tsx",
+    "frontend/src/components/vendoora/vendor/VibeReelsManager.tsx",
+    "frontend/src/components/vendoora/vendor/aiPricing.ts",
+    "frontend/src/index.css",
+    "frontend/src/pages/VendooraLandingPage.tsx",
+    "frontend/src/pages/VendorCommandCenterPage.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}
